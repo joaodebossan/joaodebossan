@@ -1,6 +1,4 @@
-# Hi, I’m João.
-
-Full-stack developer in Rio de Janeiro, Brazil. I build websites, systems and automations.
+## Full-stack developer in Rio de Janeiro, Brazil. I build websites, systems and automations.
 
 [Website](https://joaodebossan.github.io/en/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/joaodebossan/) &nbsp;·&nbsp; [WhatsApp](https://api.whatsapp.com/send?phone=5522999964431) &nbsp;·&nbsp; [Email](mailto:joaobdebossan@gmail.com) &nbsp;·&nbsp; [Português](README.md)
 
