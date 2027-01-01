@@ -1,16 +1,6 @@
-## Desenvolvedor full stack no Rio de Janeiro. Faço sites, sistemas e automações.
+## Desenvolvedor full stack
 
 [Site](https://joaodebossan.github.io/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/joaodebossan/) &nbsp;·&nbsp; [WhatsApp](https://api.whatsapp.com/send?phone=5522999964431) &nbsp;·&nbsp; [E-mail](mailto:joaobdebossan@gmail.com) &nbsp;·&nbsp; [English](README.en.md)
-
-<br>
-
-## Antes do código, a logística
-
-Trabalhei no setor logístico até migrar para a tecnologia. Desde 2025 atuo na área, com suporte helpdesk, desenvolvimento web full stack e desenvolvimento de automações.
-
-Hoje sou desenvolvedor full stack na [AON Digital](https://aondigitalmkt.com/), mantida pela [AON Marketing](https://aonmkt.com/). Lá criamos sistemas para agências: aprovação de peças, auditoria de mídia e treinamento. Também estudo Engenharia de Software na Universidade de Vassouras.
-
-<br>
 
 ## Alguns trabalhos
 
