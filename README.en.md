@@ -1,16 +1,6 @@
-## Full-stack developer in Rio de Janeiro, Brazil. I build websites, systems and automations.
+## Full-stack developer
 
 [Website](https://joaodebossan.github.io/en/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/joaodebossan/) &nbsp;·&nbsp; [WhatsApp](https://api.whatsapp.com/send?phone=5522999964431) &nbsp;·&nbsp; [Email](mailto:joaobdebossan@gmail.com) &nbsp;·&nbsp; [Português](README.md)
-
-<br>
-
-## Before code, logistics
-
-I worked in logistics before moving into tech. Since 2025 I’ve been working in the field, with helpdesk support, full-stack web development and automation.
-
-Today I’m a full-stack developer at [AON Digital](https://aondigitalmkt.com/), backed by [AON Marketing](https://aonmkt.com/). We make software for agencies: creative approval, media auditing and training. I’m also studying Software Engineering at Universidade de Vassouras.
-
-<br>
 
 ## Selected work
 
