@@ -4,6 +4,10 @@
 
 ## Alguns trabalhos
 
+**[AON Digital](https://aondigitalmkt.com/)**<br>
+Sistemas para agências: aprovação de peças, auditoria de mídia e treinamento. Entre as marcas atendidas estão Hilton, Sony Music e Som Livre.<br>
+<sub>Next.js</sub>
+
 **[The Magic Paws](https://themagicpawsshop.com/)**<br>
 Loja virtual de brinquedos e cuidados para cães e gatos, de uma equipe de saúde bucal pet da Flórida.<br>
 <sub>Loja em Shopify</sub>
